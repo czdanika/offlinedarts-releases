@@ -7,7 +7,14 @@ dart detection that runs entirely on your local network – no account, no cloud
 
 Download the latest version from **[Releases](../../releases/latest)**.
 
-### Raspberry Pi / Linux (headless)
+### Raspberry Pi / Linux (headless) – one command
+```bash
+curl -fsSL https://raw.githubusercontent.com/czdanika/offlinedarts-releases/main/install.sh | bash
+```
+This downloads the latest version, checks its signature and installs it (the same command also updates).
+Language without asking: add `-s -- --lang=en` (or `hu`, `de`) after `bash`.
+
+Or by hand, from the downloaded package:
 ```bash
 tar xzf Offline-Darts-Linux-arm64-<version>.tar.gz
 cd Offline-Darts-Linux-arm64-<version>
@@ -32,7 +39,14 @@ kamerás nyílfelismeréssel, ami teljesen a saját hálózatodon fut – fiók 
 
 A legújabb verzió a **[Kiadások (Releases)](../../releases/latest)** oldalon tölthető le.
 
-### Raspberry Pi / Linux (képernyő nélkül)
+### Raspberry Pi / Linux (képernyő nélkül) – egy paranccsal
+```bash
+curl -fsSL https://raw.githubusercontent.com/czdanika/offlinedarts-releases/main/install.sh | bash
+```
+Letölti a legújabb verziót, ellenőrzi az aláírását és telepíti (ugyanez a parancs frissít is).
+Nyelv kérdés nélkül: a `bash` után `-s -- --lang=hu` (vagy `en`, `de`).
+
+Vagy kézzel, a letöltött csomagból:
 ```bash
 tar xzf Offline-Darts-Linux-arm64-<verzió>.tar.gz
 cd Offline-Darts-Linux-arm64-<verzió>
@@ -60,7 +74,14 @@ Es enthält keinen Quellcode.
 
 Die neueste Version gibt es unter **[Releases](../../releases/latest)**.
 
-### Raspberry Pi / Linux (ohne Bildschirm)
+### Raspberry Pi / Linux (ohne Bildschirm) – mit einem Befehl
+```bash
+curl -fsSL https://raw.githubusercontent.com/czdanika/offlinedarts-releases/main/install.sh | bash
+```
+Lädt die neueste Version herunter, prüft ihre Signatur und installiert sie (derselbe Befehl aktualisiert auch).
+Sprache ohne Nachfrage: nach `bash` `-s -- --lang=de` anhängen (oder `en`, `hu`).
+
+Oder von Hand, aus dem heruntergeladenen Paket:
 ```bash
 tar xzf Offline-Darts-Linux-arm64-<Version>.tar.gz
 cd Offline-Darts-Linux-arm64-<Version>
