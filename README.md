@@ -1,11 +1,71 @@
-# Offline Darts – Releases
+<div align="center">
 
-**English** · [Magyar](#magyar) · [Deutsch](#deutsch)
+# 🎯 Offline Darts
 
-This repository only hosts the installers of **Offline Darts**, a darts scoring app with camera-based
-dart detection that runs entirely on your local network – no account, no cloud. It contains no source code.
+### Automatic darts scoring with three cameras – on your own machine, even without internet
 
-Download the latest version from **[Releases](../../releases/latest)**.
+**The board keeps score. You just throw.**
+
+[![Latest release](https://img.shields.io/github/v/release/czdanika/offlinedarts-releases?label=latest&color=2f81f7)](https://github.com/czdanika/offlinedarts-releases/releases/latest)
+[![Platforms](https://img.shields.io/badge/platforms-Raspberry%20Pi%20%7C%20Mac%20%7C%20Windows%20%7C%20Linux-22c55e)](https://github.com/czdanika/offlinedarts-releases/releases/latest)
+[![Languages](https://img.shields.io/badge/languages-English%20%7C%20Magyar%20%7C%20Deutsch-f59e0b)](#)
+[![Website](https://img.shields.io/badge/website-offlinedarts.hu-8b5cf6)](https://offlinedarts.hu)
+
+**[⬇️ Download](https://github.com/czdanika/offlinedarts-releases/releases/latest)** · **[🌐 Website](https://offlinedarts.hu)** · **[Magyar](#magyar)** · **[Deutsch](#deutsch)**
+
+<img src="img/x01-2-jatekos.jpg" alt="Offline Darts – X01 match with automatic dart detection" width="900">
+
+</div>
+
+---
+
+**Offline Darts** is a steel-tip darts scoring app for **three-camera board systems**. Three cameras around the dartboard
+watch every throw, a computer-vision engine works out exactly where each dart landed, and the score updates by itself –
+in as little as **0.6 seconds**. Everything runs **locally** on a Raspberry Pi, Mac or Windows PC: no account, no cloud,
+no subscription. It works with the hardware of commercially available three-camera darts systems.
+
+> 🧪 Currently in a public **testing phase** – frequent updates, and your feedback shapes the final version.
+
+## ✨ Features
+
+| | |
+|---|---|
+| <img src="img/x01-4-jatekos.jpg" alt="X01 with four players" width="420"> | ### 🎯 Automatic scoring<br>Camera-based dart detection with an impact zoom. No chalkboard, no mental arithmetic. One tap to correct a dart, keypad input when you play without cameras. |
+| <img src="img/cricket-3-jatekos.jpg" alt="Cricket with three players" width="420"> | ### 🏏 Cricket, just like at the pub<br>Standard and cut-throat cricket, 15–20 or 10–20, even in teams. Marks and points always in view, with an optional cricket helper. |
+| <img src="img/gyozelem-sav.jpg" alt="Victory banner with match statistics" width="420"> | ### 🎉 Celebrations<br>Banners and sounds for 180s, big checkouts and bulls; confetti, fireworks and a victory screen with stats and one-tap rematch. Optional caller voice. |
+| <img src="img/statisztika.jpg" alt="Player statistics" width="420"> | ### 📈 Stats that keep you going<br>3-dart average, first 9, checkout rate, best visit – per player, with your progress over time. |
+| <img src="img/online-lobby.jpg" alt="Online lobby" width="420"> | ### 🌍 Online play with chat<br>Open a game and friends join from their own boards. Everyone throws at their own board; the match moves on for everyone at once. 2–6 players. |
+| <img src="img/klubszerver.jpg" alt="Club server" width="420"> | ### 🏆 Club server & tournaments<br>A free, downloadable server for clubs and leagues (Windows, Mac, Linux): local online play between boards, brackets, round robin and group stages – on your own network. |
+| <img src="img/jatekosok.jpg" alt="Players and profiles" width="420"> | ### 👥 Up to six at one board<br>Player profiles, guests and computer opponents with several skill levels. Every player gets their own colour. |
+
+### 📱 Your phone is the remote
+
+<img src="img/mobil-x01.jpg" alt="Phone as remote" width="200"> &nbsp; <img src="img/tablet-x01.jpg" alt="Tablet view" width="430">
+
+Scan the QR code and your phone or tablet becomes a second display: scores, corrections, a new game – right from the board, no app to install.
+
+### 🎮 14 game modes
+**X01** (301, 501…) · **Cricket** (standard, cut-throat) · **Count Up** · **Around the Clock** · **Random Checkout** ·
+**Round the World** · **Segment Training** · **Bob's 27** · **121** · **Shanghai** · **Gotcha** · **Bermuda** · **Killer** · **Knockout**
+
+### 📷 Camera tools
+Guided setup wizard, **focus helper** with live sharpness bars, automatic calibration that keeps itself accurate
+(re-checked at startup and every hour, with a warning if a camera has moved), per-camera image settings.
+
+## ⬇️ Download
+
+| Platform | Package |
+|---|---|
+| 🍓 **Raspberry Pi 4** (ARM64) | `Offline-Darts-Linux-arm64-….tar.gz` or the one-line installer below |
+| 🐧 **Linux PC** (x64 · Debian, Ubuntu) | `Offline-Darts-Linux-x64-….tar.gz` |
+| 🍎 **Mac – Apple Silicon** (M1 and newer) | `Offline-Darts-Mac-….dmg` |
+| 🍏 **Mac – Intel** (macOS 12+) | `Offline-Darts-Mac-Intel-….dmg` |
+| 🪟 **Windows 10 / 11** (x64) | `Offline-Darts-Setup-….exe` |
+
+👉 **[Get the latest release](https://github.com/czdanika/offlinedarts-releases/releases/latest)** – every release is signed, and installed devices update themselves.
+
+<details>
+<summary><b>📖 Installation guide (Raspberry Pi, Linux, Mac, Windows)</b></summary>
 
 ### Raspberry Pi / Linux (headless) – one command
 ```bash
@@ -51,16 +111,27 @@ Run `Offline-Darts-Setup-<version>.exe`. If Windows SmartScreen shows “Windows
 On Mac and Windows the Offline Darts window starts the game; open the address it shows on any phone, tablet or
 computer on the same network. Updates: the **Update** button in the Offline Darts window.
 
-© Czibolya Dániel. All rights reserved.
+</details>
 
 ---
 
 ## Magyar
 
-Ez a tároló csak az **Offline Darts** telepítőit tartalmazza. Az Offline Darts egy darts-pontozó alkalmazás
-kamerás nyílfelismeréssel, ami teljesen a saját hálózatodon fut – fiók és felhő nélkül. Forráskód nincs benne.
+**Offline Darts – automatikus darts-pontozás három kamerával, a saját gépeden, akár internet nélkül.**
+A tábla számol, te csak dobsz!
 
-A legújabb verzió a **[Kiadások (Releases)](../../releases/latest)** oldalon tölthető le.
+- 🎯 **Automatikus pontozás** – a kamerák látják, hova csapódott a nyíl, a pont akár 0,6 mp alatt felkerül
+- 🎮 **14 játékmód** – X01, krikett, Shanghai, Killer, Bob's 27, kiszálló-gyakorlás és még sok más
+- 🌍 **Online játék chattel**, és **klubszerver** saját tornákhoz, helyi hálózaton
+- 📈 **Statisztika** – átlag, első 9, kiszálló-arány, fejlődés
+- 📱 **A telefonod a távirányító** – QR-kód, alkalmazás telepítése nélkül
+- 📷 **Fókusz-segéd** és önmagát karbantartó **kalibrálás**
+- 🔒 Fiók és felhő nélkül, Raspberry Pi-n, Macen és Windowson
+
+👉 **[Letöltés](https://github.com/czdanika/offlinedarts-releases/releases/latest)** · **[Weboldal](https://offlinedarts.hu)**
+
+<details>
+<summary><b>📖 Telepítési útmutató</b></summary>
 
 ### Raspberry Pi / Linux (képernyő nélkül) – egy paranccsal
 ```bash
@@ -109,17 +180,27 @@ tanúsítvánnyal aláírva).
 Macen és Windowson az Offline Darts ablaka indítja a játékot; az ott látható címet nyisd meg bármelyik telefon,
 tablet vagy számítógép böngészőjében ugyanazon a hálózaton. Frissítés: az Offline Darts ablakában a **Frissítés** gomb.
 
-© Czibolya Dániel. Minden jog fenntartva.
+</details>
 
 ---
 
 ## Deutsch
 
-Dieses Repository enthält nur die Installationspakete von **Offline Darts**, einer Darts-Zähl-App mit
-kamerabasierter Pfeilerkennung, die vollständig im eigenen Netzwerk läuft – ohne Konto, ohne Cloud.
-Es enthält keinen Quellcode.
+**Offline Darts – automatische Darts-Zählung mit drei Kameras, auf dem eigenen Rechner, auch ohne Internet.**
+Die Scheibe zählt, du wirfst nur!
 
-Die neueste Version gibt es unter **[Releases](../../releases/latest)**.
+- 🎯 **Automatische Zählung** – die Kameras sehen, wo der Pfeil steckt; der Punktestand steht in nur 0,6 s
+- 🎮 **14 Spielmodi** – X01, Cricket, Shanghai, Killer, Bob's 27, Checkout-Training und mehr
+- 🌍 **Online-Spiel mit Chat** und **Vereinsserver** für eigene Turniere im lokalen Netz
+- 📈 **Statistiken** – Average, First 9, Checkout-Quote, Fortschritt
+- 📱 **Das Handy als Fernbedienung** – QR-Code scannen, keine App nötig
+- 📷 **Fokus-Hilfe** und eine **Kalibrierung**, die sich selbst genau hält
+- 🔒 Ohne Konto und Cloud – auf Raspberry Pi, Mac und Windows
+
+👉 **[Download](https://github.com/czdanika/offlinedarts-releases/releases/latest)** · **[Website](https://offlinedarts.hu)**
+
+<details>
+<summary><b>📖 Installationsanleitung</b></summary>
 
 ### Raspberry Pi / Linux (ohne Bildschirm) – mit einem Befehl
 ```bash
@@ -167,4 +248,10 @@ kostenpflichtigen Zertifikat signiert).
 Auf Mac und Windows startet das Offline-Darts-Fenster das Spiel; die dort angezeigte Adresse auf einem Handy,
 Tablet oder Computer im selben Netzwerk öffnen. Updates: die Schaltfläche **Aktualisieren** im Offline-Darts-Fenster.
 
-© Czibolya Dániel. Alle Rechte vorbehalten.
+</details>
+
+---
+
+<sub>This repository contains only installers and updates – no source code. © Czibolya Dániel. All rights reserved.</sub>
+
+<sub>#darts #steeldarts #dartscorer #dartscounter #dartboard #computervision #raspberrypi #x01 #501 #cricket #dartstraining #dartsapp #selfhosted</sub>
