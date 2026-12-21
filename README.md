@@ -30,13 +30,13 @@ no subscription. It works with the hardware of commercially available three-came
 
 | | |
 |---|---|
-| <img src="img/x01-4-jatekos.jpg" alt="X01 with four players" width="420"> | ### 🎯 Automatic scoring<br>Camera-based dart detection with an impact zoom. No chalkboard, no mental arithmetic. One tap to correct a dart, keypad input when you play without cameras. |
-| <img src="img/cricket-3-jatekos.jpg" alt="Cricket with three players" width="420"> | ### 🏏 Cricket, just like at the pub<br>Standard and cut-throat cricket, 15–20 or 10–20, even in teams. Marks and points always in view, with an optional cricket helper. |
-| <img src="img/gyozelem-sav.jpg" alt="Victory banner with match statistics" width="420"> | ### 🎉 Celebrations<br>Banners and sounds for 180s, big checkouts and bulls; confetti, fireworks and a victory screen with stats and one-tap rematch. Optional caller voice. |
-| <img src="img/statisztika.jpg" alt="Player statistics" width="420"> | ### 📈 Stats that keep you going<br>3-dart average, first 9, checkout rate, best visit – per player, with your progress over time. |
-| <img src="img/online-lobby.jpg" alt="Online lobby" width="420"> | ### 🌍 Online play with chat<br>Open a game and friends join from their own boards. Everyone throws at their own board; the match moves on for everyone at once. 2–6 players. |
-| <img src="img/klubszerver.jpg" alt="Club server" width="420"> | ### 🏆 Club server & tournaments<br>A free, downloadable server for clubs and leagues (Windows, Mac, Linux): local online play between boards, brackets, round robin and group stages – on your own network. |
-| <img src="img/jatekosok.jpg" alt="Players and profiles" width="420"> | ### 👥 Up to six at one board<br>Player profiles, guests and computer opponents with several skill levels. Every player gets their own colour. |
+| <img src="img/x01-4-jatekos.jpg" alt="X01 with four players" width="420"> | <h3>🎯 Automatic scoring</h3>Camera-based dart detection with an impact zoom. No chalkboard, no mental arithmetic. One tap to correct a dart, keypad input when you play without cameras. |
+| <img src="img/cricket-3-jatekos.jpg" alt="Cricket with three players" width="420"> | <h3>🏏 Cricket, just like at the pub</h3>Standard and cut-throat cricket, 15–20 or 10–20, even in teams. Marks and points always in view, with an optional cricket helper. |
+| <img src="img/gyozelem-sav.jpg" alt="Victory banner with match statistics" width="420"> | <h3>🎉 Celebrations</h3>Banners and sounds for 180s, big checkouts and bulls; confetti, fireworks and a victory screen with stats and one-tap rematch. Optional caller voice. |
+| <img src="img/statisztika.jpg" alt="Player statistics" width="420"> | <h3>📈 Stats that keep you going</h3>3-dart average, first 9, checkout rate, best visit – per player, with your progress over time. |
+| <img src="img/online-lobby.jpg" alt="Online lobby" width="420"> | <h3>🌍 Online play with chat</h3>Open a game and friends join from their own boards. Everyone throws at their own board; the match moves on for everyone at once. 2–6 players. |
+| <img src="img/klubszerver.jpg" alt="Club server" width="420"> | <h3>🏆 Club server & tournaments</h3>A free, downloadable server for clubs and leagues (Windows, Mac, Linux): local online play between boards, brackets, round robin and group stages – on your own network. |
+| <img src="img/jatekosok.jpg" alt="Players and profiles" width="420"> | <h3>👥 Up to six at one board</h3>Player profiles, guests and computer opponents with several skill levels. Every player gets their own colour. |
 
 ### 📱 Your phone is the remote
 
