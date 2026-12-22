@@ -44,9 +44,9 @@ no subscription. It works with the hardware of commercially available three-came
 
 Scan the QR code and your phone or tablet becomes a second display: scores, corrections, a new game – right from the board, no app to install.
 
-### 15 game modes
+### 16 game modes
 **X01** (301, 501…) · **Cricket** (standard, cut-throat) · **Count Up** · **Around the Clock** · **Random Checkout** ·
-**Round the World** · **Segment Training** · **Bob's 27** · **121** · **Shanghai** · **Gotcha** · **Bermuda** · **Killer** · **Knockout** · **Safe Cracker**
+**Round the World** · **Segment Training** · **Bob's 27** · **121** · **Shanghai** · **Gotcha** · **Bermuda** · **Killer** · **Knockout** · **Safe Cracker** · **Roulette**
 
 ### Camera tools
 Guided setup wizard, **focus helper** with live sharpness bars, automatic calibration that keeps itself accurate
@@ -121,7 +121,7 @@ computer on the same network. Updates: the **Update** button in the Offline Dart
 A tábla számol, te csak dobsz!
 
 - **Automatikus pontozás** – a kamerák látják, hova csapódott a nyíl, a pont akár 0,6 mp alatt felkerül
-- **15 játékmód** – X01, krikett, Shanghai, Killer, Bob's 27, kiszálló-gyakorlás és még sok más
+- **16 játékmód** – X01, krikett, Shanghai, Killer, Bob's 27, kiszálló-gyakorlás és még sok más
 - **Online játék chattel**, és **klubszerver** saját tornákhoz, helyi hálózaton
 - **Statisztika** – átlag, első 9, kiszálló-arány, fejlődés
 - **A telefonod a távirányító** – QR-kód, alkalmazás telepítése nélkül
@@ -190,7 +190,7 @@ tablet vagy számítógép böngészőjében ugyanazon a hálózaton. Frissíté
 Die Scheibe zählt, du wirfst nur!
 
 - **Automatische Zählung** – die Kameras sehen, wo der Pfeil steckt; der Punktestand steht in nur 0,6 s
-- **15 Spielmodi** – X01, Cricket, Shanghai, Killer, Bob's 27, Checkout-Training und mehr
+- **16 Spielmodi** – X01, Cricket, Shanghai, Killer, Bob's 27, Checkout-Training und mehr
 - **Online-Spiel mit Chat** und **Vereinsserver** für eigene Turniere im lokalen Netz
 - **Statistiken** – Average, First 9, Checkout-Quote, Fortschritt
 - **Das Handy als Fernbedienung** – QR-Code scannen, keine App nötig
