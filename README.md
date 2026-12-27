@@ -2,7 +2,7 @@
 
 # Offline Darts
 
-### Automatic darts scoring with three cameras – on your own machine, even without internet
+### Automatic darts scoring with three or four cameras – on your own machine, even without internet
 
 **The board keeps score. You just throw.**
 
@@ -12,7 +12,7 @@
 [![Website](https://img.shields.io/badge/website-offlinedarts.hu-8b5cf6)](https://offlinedarts.hu)
 [![Discord](https://img.shields.io/badge/Discord-help%20and%20news-5865F2)](https://offlinedarts.hu/discord)
 
-**[Download](https://github.com/czdanika/offlinedarts-releases/releases/latest)** · **[Website](https://offlinedarts.hu)** · **[Discord](https://offlinedarts.hu/discord)** · **[Magyar](#magyar)** · **[Deutsch](#deutsch)**
+**[Download](https://github.com/czdanika/offlinedarts-releases/releases/latest)** · **[Website](https://offlinedarts.hu)** · **[Discord](https://offlinedarts.hu/discord)** · **[Raspberry Pi](#raspberry-pi-sd-card-image-with-its-own-wi-fi)** · **[Magyar](#magyar)** · **[Deutsch](#deutsch)**
 
 <img src="img/x01-2-jatekos.jpg" alt="Offline Darts – X01 match with automatic dart detection" width="900">
 
@@ -20,10 +20,10 @@
 
 ---
 
-**Offline Darts** is a steel-tip darts scoring app for **three-camera board systems**. Three cameras around the dartboard
+**Offline Darts** is a steel-tip darts scoring app for **three-camera and four-camera board systems**. The cameras around the dartboard
 watch every throw, a computer-vision engine works out exactly where each dart landed, and the score updates by itself –
 in as little as **0.6 seconds**. Everything runs **locally** on a Raspberry Pi, Mac or Windows PC: no account, no cloud,
-no subscription. It works with the hardware of commercially available three-camera darts systems.
+no subscription. It works with the hardware of commercially available three- and four-camera darts systems.
 
 > Currently in a public **testing phase** – frequent updates, and your feedback shapes the final version.
 
@@ -55,20 +55,56 @@ Scan the QR code and your phone or tablet becomes a second display: scores, corr
 **Round the World** · **Segment Training** · **Bob's 27** · **121** · **Shanghai** · **Gotcha** · **Bermuda** · **Killer** · **Knockout** · **Safe Cracker** · **Roulette**
 
 ### Camera tools
-Guided setup wizard, **focus helper** with live sharpness bars, automatic calibration that keeps itself accurate
+Guided setup wizard that detects whether you have three or four cameras, **focus helper** with live sharpness bars, automatic calibration that keeps itself accurate
 (re-checked at startup and every hour, with a warning if a camera has moved), per-camera image settings.
 
 ## Download
 
 | Platform | Package |
 |---|---|
-| **Raspberry Pi 4** (ARM64) | `Offline-Darts-Linux-arm64-….tar.gz` or the one-line installer below |
+| **Raspberry Pi 4 / 5 – ready-made SD card** | `Offline-Darts-SD-RaspberryPi-….img.xz` – no command line needed, see [Raspberry Pi](#raspberry-pi-sd-card-image-with-its-own-wi-fi) |
+| **Raspberry Pi 4 / 5 – existing system** (64-bit) | `Offline-Darts-Linux-arm64-….tar.gz` or the one-line installer below |
 | **Linux PC** (x64 · Debian, Ubuntu) | `Offline-Darts-Linux-x64-….tar.gz` |
 | **Mac – Apple Silicon** (M1 and newer) | `Offline-Darts-Mac-….dmg` |
 | **Mac – Intel** (macOS 12+) | `Offline-Darts-Mac-Intel-….dmg` |
 | **Windows 10 / 11** (x64) | `Offline-Darts-Setup-….exe` |
 
 **[Get the latest release](https://github.com/czdanika/offlinedarts-releases/releases/latest)** – every release is signed, and installed devices update themselves.
+
+## Raspberry Pi: SD card image with its own Wi-Fi
+
+Turn a **Raspberry Pi 4 or 5** into a self-contained automatic darts scorer. The SD card image contains the operating
+system and the complete program: no monitor, no keyboard, no command line. The Pi runs the camera-based dart detection
+and the game, and your phone, tablet or TV shows it in a browser.
+
+**You need:** a Raspberry Pi 4 or 5, a microSD card (16 GB or more, A1 or A2), a proper power supply, three or four
+identical USB cameras, and a phone.
+
+### Install from the SD card image
+1. Download `Offline-Darts-SD-RaspberryPi-….img.xz` from the [latest release](https://github.com/czdanika/offlinedarts-releases/releases/latest). Don't unpack it.
+2. Write it with [Raspberry Pi Imager](https://www.raspberrypi.com/software/): **Use custom** at the bottom of the system list. Say **no** to customisation. The card will be erased.
+3. Insert the card, connect the cameras, then the power. The first start takes about 5 minutes, with automatic restarts.
+4. On your phone, join the **OfflineDarts-Setup** Wi-Fi (password `offlinedarts`). The setup page opens by itself, or go to `http://10.42.0.1`.
+5. Choose your home Wi-Fi, switch your phone back to it, and open `http://offlinedarts.local`.
+
+### Play without a router or internet
+At a holiday home, in the garage, at the pub or at a garden party, the board can **open its own local Wi-Fi network**.
+Phones and tablets connect straight to it. No router, SIM card or mobile data needed.
+
+1. Switch on the Pi. If it finds no known Wi-Fi, its own network appears after about a minute.
+2. Join it and choose **Play without Wi-Fi**. The board remembers this, and next time the game opens right away.
+3. Set your own network name and password under **Settings → Network and security → Own Wi-Fi**.
+
+Scoring, all 16 game modes, statistics, player profiles and an already entered licence work without internet. Online play and
+software updates need an internet connection.
+
+### Good to know
+- **New place, new router?** If the Pi can't find a known Wi-Fi, the setup network comes back by itself.
+- **SSH** is off by default and there is no factory password. Turn it on in Settings, protected by the admin PIN.
+- **Updates** install from Settings with one button. Matches, players and settings are kept.
+- The board's own Wi-Fi is part of the SD card version, not of the one-line installer.
+
+**[Full Raspberry Pi guide and troubleshooting](https://offlinedarts.hu/en/raspberry-pi/)**
 
 <details>
 <summary><b>Installation guide (Raspberry Pi, Linux, Mac, Windows)</b></summary>
@@ -123,7 +159,7 @@ computer on the same network. Updates: the **Update** button in the Offline Dart
 
 ## Magyar
 
-**Offline Darts – automatikus darts-pontozás három kamerával, a saját gépeden, akár internet nélkül.**
+**Offline Darts – automatikus darts-pontozás három vagy négy kamerával, a saját gépeden, akár internet nélkül.**
 A tábla számol, te csak dobsz!
 
 - **Automatikus pontozás** – a kamerák látják, hova csapódott a nyíl, a pont akár 0,6 mp alatt felkerül
@@ -132,9 +168,29 @@ A tábla számol, te csak dobsz!
 - **Statisztika** – átlag, első 9, kiszálló-arány, fejlődés
 - **A telefonod a távirányító** – QR-kód, alkalmazás telepítése nélkül
 - **Fókusz-segéd** és önmagát karbantartó **kalibrálás**
+- **Három- és négykamerás táblákhoz**, a beállító magától felismeri a kamerák számát
 - Fiók és felhő nélkül, Raspberry Pi-n, Macen és Windowson
 
 **[Letöltés](https://github.com/czdanika/offlinedarts-releases/releases/latest)** · **[Weboldal](https://offlinedarts.hu)** · **[Klubszerver](https://github.com/czdanika/offlinedarts-server-releases#magyar)** · **[Discord](https://offlinedarts.hu/discord)**
+
+### Raspberry Pi: kész SD-kártya, saját wifivel
+
+A **Raspberry Pi 4 vagy 5** önálló, automatikus darts-pontozóvá alakítható. A kártyaképen rajta van az operációs
+rendszer és a teljes program: monitor, billentyűzet és parancssor nem kell. A játékot telefonon, tableten vagy tévén,
+böngészőben látod.
+
+1. Töltsd le az `Offline-Darts-SD-RaspberryPi-….img.xz` fájlt a [legújabb kiadásból](https://github.com/czdanika/offlinedarts-releases/releases/latest). Kicsomagolni nem kell.
+2. Írd ki a [Raspberry Pi Imagerrel](https://www.raspberrypi.com/software/) egy legalább 16 GB-os kártyára: a lista alján **Use custom**. A testreszabásra mondj nemet. A kártya tartalma törlődik.
+3. Kártya a Pi-be, kamerák az USB-re, végül a táp. Az első indulás kb. 5 perc, közben magától újraindul.
+4. A telefonoddal csatlakozz az **OfflineDarts-Setup** wifire (jelszó: `offlinedarts`). A beállító magától megnyílik, vagy itt éred el: `http://10.42.0.1`
+5. Válaszd ki az otthoni wifit, lépj vissza rá a telefonnal is, és nyisd meg: `http://offlinedarts.local`
+
+**Router és internet nélkül, például nyaralóban, garázsban vagy kerti bulin** a tábla saját helyi wifit ad. Csatlakozz rá
+telefonnal, és válaszd a **Játék wifi nélkül** gombot. Legközelebb rögtön a játék nyílik meg. Saját név és jelszó: **Beállítások → Hálózat és
+biztonság → Saját wifi**. A pontozás, a 16 játékmód, a statisztika és a már megadott licenc internet nélkül is működik. Az online játékhoz és a
+frissítéshez internet kell.
+
+**[Részletes Raspberry Pi leírás és hibaelhárítás](https://offlinedarts.hu/raspberry-pi/)**
 
 <details>
 <summary><b>Telepítési útmutató</b></summary>
@@ -192,7 +248,7 @@ tablet vagy számítógép böngészőjében ugyanazon a hálózaton. Frissíté
 
 ## Deutsch
 
-**Offline Darts – automatische Darts-Zählung mit drei Kameras, auf dem eigenen Rechner, auch ohne Internet.**
+**Offline Darts – automatische Darts-Zählung mit drei oder vier Kameras, auf dem eigenen Rechner, auch ohne Internet.**
 Die Scheibe zählt, du wirfst nur!
 
 - **Automatische Zählung** – die Kameras sehen, wo der Pfeil steckt; der Punktestand steht in nur 0,6 s
@@ -201,9 +257,28 @@ Die Scheibe zählt, du wirfst nur!
 - **Statistiken** – Average, First 9, Checkout-Quote, Fortschritt
 - **Das Handy als Fernbedienung** – QR-Code scannen, keine App nötig
 - **Fokus-Hilfe** und eine **Kalibrierung**, die sich selbst genau hält
+- **Für Boards mit drei oder vier Kameras**, die Einrichtung erkennt die Anzahl von selbst
 - Ohne Konto und Cloud – auf Raspberry Pi, Mac und Windows
 
 **[Download](https://github.com/czdanika/offlinedarts-releases/releases/latest)** · **[Website](https://offlinedarts.hu/de/)** · **[Vereinsserver](https://github.com/czdanika/offlinedarts-server-releases#deutsch)** · **[Discord](https://offlinedarts.hu/discord)**
+
+### Raspberry Pi: fertige SD-Karte mit eigenem WLAN
+
+Ein **Raspberry Pi 4 oder 5** wird damit zum eigenständigen automatischen Darts-Zähler. Das Image enthält Betriebssystem und
+Programm: ohne Monitor, Tastatur und Kommandozeile. Das Spiel siehst du im Browser von Handy, Tablet oder Fernseher.
+
+1. `Offline-Darts-SD-RaspberryPi-….img.xz` aus der [neuesten Version](https://github.com/czdanika/offlinedarts-releases/releases/latest) herunterladen. Nicht entpacken.
+2. Mit dem [Raspberry Pi Imager](https://www.raspberrypi.com/software/) auf eine Karte ab 16 GB schreiben: ganz unten in der Liste **Use custom**. Die Anpassung ablehnen. Der Inhalt der Karte wird gelöscht.
+3. Karte einstecken, Kameras anschließen, zuletzt den Strom. Der erste Start dauert etwa 5 Minuten, mit automatischen Neustarts.
+4. Am Handy mit dem WLAN **OfflineDarts-Setup** verbinden (Passwort `offlinedarts`). Die Einrichtung öffnet sich von selbst oder unter `http://10.42.0.1`.
+5. Heim-WLAN auswählen, das Handy wieder damit verbinden und `http://offlinedarts.local` öffnen.
+
+**Ohne Router und Internet, etwa im Ferienhaus, in der Garage oder auf der Gartenparty,** öffnet das Board ein eigenes lokales WLAN. Mit
+dem Handy verbinden und **Ohne WLAN spielen** wählen. Beim nächsten Mal öffnet sich direkt das Spiel. Eigener Name und eigenes Passwort: **Einstellungen →
+Netzwerk und Sicherheit → Eigenes WLAN**. Zählung, 16 Spielmodi, Statistik und eine bereits eingegebene Lizenz funktionieren ohne Internet.
+Online-Spiel und Updates brauchen eine Verbindung.
+
+**[Ausführliche Raspberry-Pi-Anleitung und Problemlösungen](https://offlinedarts.hu/de/raspberry-pi/)**
 
 <details>
 <summary><b>Installationsanleitung</b></summary>
@@ -260,4 +335,4 @@ Tablet oder Computer im selben Netzwerk öffnen. Updates: die Schaltfläche **Ak
 
 <sub>This repository contains only installers and updates – no source code. © Czibolya Dániel. All rights reserved.</sub>
 
-<sub>#darts #steeldarts #dartscorer #dartscounter #dartboard #computervision #raspberrypi #x01 #501 #cricket #dartstraining #dartsapp #selfhosted</sub>
+<sub>#darts #steeldarts #dartscorer #dartscounter #dartboard #3camera #4camera #computervision #raspberrypi #x01 #501 #cricket #dartstraining #dartsapp #selfhosted</sub>
