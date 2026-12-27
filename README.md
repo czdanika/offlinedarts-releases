@@ -10,8 +10,9 @@
 [![Platforms](https://img.shields.io/badge/platforms-Raspberry%20Pi%20%7C%20Mac%20%7C%20Windows%20%7C%20Linux-22c55e)](https://github.com/czdanika/offlinedarts-releases/releases/latest)
 [![Languages](https://img.shields.io/badge/languages-English%20%7C%20Magyar%20%7C%20Deutsch-f59e0b)](#)
 [![Website](https://img.shields.io/badge/website-offlinedarts.hu-8b5cf6)](https://offlinedarts.hu)
+[![Discord](https://img.shields.io/badge/Discord-help%20and%20news-5865F2)](https://offlinedarts.hu/discord)
 
-**[Download](https://github.com/czdanika/offlinedarts-releases/releases/latest)** · **[Website](https://offlinedarts.hu)** · **[Magyar](#magyar)** · **[Deutsch](#deutsch)**
+**[Download](https://github.com/czdanika/offlinedarts-releases/releases/latest)** · **[Website](https://offlinedarts.hu)** · **[Discord](https://offlinedarts.hu/discord)** · **[Magyar](#magyar)** · **[Deutsch](#deutsch)**
 
 <img src="img/x01-2-jatekos.jpg" alt="Offline Darts – X01 match with automatic dart detection" width="900">
 
@@ -31,20 +32,25 @@ no subscription. It works with the hardware of commercially available three-came
 | | |
 |---|---|
 | <img src="img/x01-4-jatekos.jpg" alt="X01 with four players" width="420"> | <h3>Automatic scoring</h3>Camera-based dart detection with an impact zoom. No chalkboard, no mental arithmetic. One tap to correct a dart, keypad input when you play without cameras. |
+| <img src="img/result-view.jpg" alt="Result view with large numbers" width="420"> | <h3>Readable from the oche</h3>The Result view shows the score, each dart and the round total in large numbers, in three layouts. |
 | <img src="img/cricket-3-jatekos.jpg" alt="Cricket with three players" width="420"> | <h3>Cricket, just like at the pub</h3>Standard and cut-throat cricket, 15–20 or 10–20, even in teams. Marks and points always in view, with an optional cricket helper. |
-| <img src="img/gyozelem-sav.jpg" alt="Victory banner with match statistics" width="420"> | <h3>Celebrations</h3>Banners and sounds for 180s, big checkouts and bulls; confetti, fireworks and a victory screen with stats and one-tap rematch. Optional caller voice. |
-| <img src="img/statisztika.jpg" alt="Player statistics" width="420"> | <h3>Stats that keep you going</h3>3-dart average, first 9, checkout rate, best visit – per player, with your progress over time. |
+| <img src="img/win-screen.jpg" alt="Win screen with match statistics" width="420"> | <h3>Celebrations</h3>Banners and sounds for 180s, big checkouts and bulls; confetti, fireworks and a victory screen with stats and one-tap rematch. Optional caller voice. |
+| <img src="img/heatmap.jpg" alt="Statistics with a heatmap of every dart" width="420"> | <h3>Stats that keep you going</h3>Average, first 9, checkout rate, best visit and your progress over time. The heatmap shows where your darts land and which way they drift. |
+| <img src="img/share-card.jpg" alt="Share card for a 180" width="300"> | <h3>Share your best moments</h3>Turn a win, a 180, a big checkout or your progress into a picture, with your own caption and photo. |
 | <img src="img/online-lobby.jpg" alt="Online lobby" width="420"> | <h3>Online play with chat</h3>Open a game and friends join from their own boards. Everyone throws at their own board; the match moves on for everyone at once. 2–6 players. |
-| <img src="img/klubszerver.jpg" alt="Club server" width="420"> | <h3>Club server & tournaments</h3>A free, downloadable server for clubs and leagues (Windows, Mac, Linux): local online play between boards, brackets, round robin and group stages – on your own network. |
+| <img src="img/klubszerver.jpg" alt="Club server" width="420"> | <h3>Club server & tournaments</h3>A free, downloadable server for clubs and leagues (Windows, Mac, Linux): local online play between boards, brackets, round robin and group stages – on your own network. **[Club server: download and setup](https://github.com/czdanika/offlinedarts-server-releases)** |
 | <img src="img/jatekosok.jpg" alt="Players and profiles" width="420"> | <h3>Up to six at one board</h3>Player profiles, guests and computer opponents with several skill levels. Every player gets their own colour. |
 
 ### Your phone is the remote
 
-<img src="img/mobil-x01.jpg" alt="Phone as remote" width="200"> &nbsp; <img src="img/tablet-x01.jpg" alt="Tablet view" width="430">
+<img src="img/phone-result.jpg" alt="Result view on a phone" width="200"> &nbsp; <img src="img/phone-stats.jpg" alt="Statistics on a phone" width="200"> &nbsp; <img src="img/tablet-x01.jpg" alt="Tablet view" width="430">
 
 Scan the QR code and your phone or tablet becomes a second display: scores, corrections, a new game – right from the board, no app to install.
 
 ### 16 game modes
+
+<img src="img/roulette.jpg" alt="Roulette, one of the 16 game modes" width="430"> &nbsp; <img src="img/new-game.jpg" alt="Setting up a new game" width="430">
+
 **X01** (301, 501…) · **Cricket** (standard, cut-throat) · **Count Up** · **Around the Clock** · **Random Checkout** ·
 **Round the World** · **Segment Training** · **Bob's 27** · **121** · **Shanghai** · **Gotcha** · **Bermuda** · **Killer** · **Knockout** · **Safe Cracker** · **Roulette**
 
@@ -128,7 +134,7 @@ A tábla számol, te csak dobsz!
 - **Fókusz-segéd** és önmagát karbantartó **kalibrálás**
 - Fiók és felhő nélkül, Raspberry Pi-n, Macen és Windowson
 
-**[Letöltés](https://github.com/czdanika/offlinedarts-releases/releases/latest)** · **[Weboldal](https://offlinedarts.hu)**
+**[Letöltés](https://github.com/czdanika/offlinedarts-releases/releases/latest)** · **[Weboldal](https://offlinedarts.hu)** · **[Klubszerver](https://github.com/czdanika/offlinedarts-server-releases#magyar)** · **[Discord](https://offlinedarts.hu/discord)**
 
 <details>
 <summary><b>Telepítési útmutató</b></summary>
@@ -197,7 +203,7 @@ Die Scheibe zählt, du wirfst nur!
 - **Fokus-Hilfe** und eine **Kalibrierung**, die sich selbst genau hält
 - Ohne Konto und Cloud – auf Raspberry Pi, Mac und Windows
 
-**[Download](https://github.com/czdanika/offlinedarts-releases/releases/latest)** · **[Website](https://offlinedarts.hu)**
+**[Download](https://github.com/czdanika/offlinedarts-releases/releases/latest)** · **[Website](https://offlinedarts.hu/de/)** · **[Vereinsserver](https://github.com/czdanika/offlinedarts-server-releases#deutsch)** · **[Discord](https://offlinedarts.hu/discord)**
 
 <details>
 <summary><b>Installationsanleitung</b></summary>
