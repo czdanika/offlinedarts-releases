@@ -2,7 +2,7 @@
 #
 # Offline Darts – telepítés / frissítés egy paranccsal (a legújabb kiadásból):
 #   curl -fsSL https://raw.githubusercontent.com/czdanika/offlinedarts-releases/main/install.sh | bash
-#   … | bash -s -- --lang=hu          (a kapcsolókat a csomag install.sh-ja kapja: --lang=en|hu|de, --no-vision)
+#   … | bash -s -- --lang=hu          (a kapcsolókat a csomag install.sh-ja kapja: --lang=en|hu|de|nl|fr|pl|cs, --no-vision)
 #
 # Lépések: latest.json letöltése → Ed25519-aláírás ellenőrzése (a beépített nyilvános kulccsal) → a csomag
 # letöltése → SHA-256 ellenőrzés → kicsomagolás → sudo ./install.sh. Hibánál semmit nem telepít.

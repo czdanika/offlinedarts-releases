@@ -8,11 +8,11 @@
 
 [![Latest release](https://img.shields.io/github/v/release/czdanika/offlinedarts-releases?label=latest&color=2f81f7)](https://github.com/czdanika/offlinedarts-releases/releases/latest)
 [![Platforms](https://img.shields.io/badge/platforms-Raspberry%20Pi%20%7C%20Mac%20%7C%20Windows%20%7C%20Linux-22c55e)](https://github.com/czdanika/offlinedarts-releases/releases/latest)
-[![Languages](https://img.shields.io/badge/languages-English%20%7C%20Magyar%20%7C%20Deutsch-f59e0b)](#)
+[![Languages](https://img.shields.io/badge/languages-English%20%7C%20Magyar%20%7C%20Deutsch%20%7C%20Nederlands%20%7C%20Fran%C3%A7ais%20%7C%20Polski%20%7C%20%C4%8Ce%C5%A1tina-f59e0b)](#)
 [![Website](https://img.shields.io/badge/website-offlinedarts.hu-8b5cf6)](https://offlinedarts.hu)
 [![Discord](https://img.shields.io/badge/Discord-help%20and%20news-5865F2)](https://offlinedarts.hu/discord)
 
-**[Download](https://github.com/czdanika/offlinedarts-releases/releases/latest)** · **[Website](https://offlinedarts.hu)** · **[Discord](https://offlinedarts.hu/discord)** · **[Raspberry Pi](#raspberry-pi-sd-card-image-with-its-own-wi-fi)** · **[Magyar](#magyar)** · **[Deutsch](#deutsch)**
+**[Download](https://github.com/czdanika/offlinedarts-releases/releases/latest)** · **[Website](https://offlinedarts.hu)** · **[Discord](https://offlinedarts.hu/discord)** · **[Raspberry Pi](#raspberry-pi-sd-card-image-with-its-own-wi-fi)** · **[Magyar](#magyar)** · **[Deutsch](#deutsch)** · **[Nederlands](README.nl.md)** · **[Français](README.fr.md)** · **[Polski](README.pl.md)** · **[Čeština](README.cs.md)**
 
 <img src="img/x01-2-jatekos.jpg" alt="Offline Darts – X01 match with automatic dart detection" width="900">
 
@@ -114,7 +114,7 @@ software updates need an internet connection.
 curl -fsSL https://raw.githubusercontent.com/czdanika/offlinedarts-releases/main/install.sh | bash
 ```
 This downloads the latest version, checks its signature and installs it (the same command also updates).
-Language without asking: add `-s -- --lang=en` (or `hu`, `de`) after `bash`.
+Language without asking: add `-s -- --lang=en` (or `hu`, `de`, `nl`, `fr`, `pl`, `cs`) after `bash`.
 
 Or by hand, from the downloaded package:
 ```bash
@@ -200,7 +200,7 @@ frissítéshez internet kell.
 curl -fsSL https://raw.githubusercontent.com/czdanika/offlinedarts-releases/main/install.sh | bash
 ```
 Letölti a legújabb verziót, ellenőrzi az aláírását és telepíti (ugyanez a parancs frissít is).
-Nyelv kérdés nélkül: a `bash` után `-s -- --lang=hu` (vagy `en`, `de`).
+Nyelv kérdés nélkül: a `bash` után `-s -- --lang=hu` (vagy `en`, `de`, `nl`, `fr`, `pl`, `cs`).
 
 Vagy kézzel, a letöltött csomagból:
 ```bash
@@ -288,7 +288,7 @@ Online-Spiel und Updates brauchen eine Verbindung.
 curl -fsSL https://raw.githubusercontent.com/czdanika/offlinedarts-releases/main/install.sh | bash
 ```
 Lädt die neueste Version herunter, prüft ihre Signatur und installiert sie (derselbe Befehl aktualisiert auch).
-Sprache ohne Nachfrage: nach `bash` `-s -- --lang=de` anhängen (oder `en`, `hu`).
+Sprache ohne Nachfrage: nach `bash` `-s -- --lang=de` anhängen (oder `en`, `hu`, `nl`, `fr`, `pl`, `cs`).
 
 Oder von Hand, aus dem heruntergeladenen Paket:
 ```bash
