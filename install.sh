@@ -2,7 +2,7 @@
 #
 # Offline Darts – telepítés / frissítés egy paranccsal (a legújabb kiadásból):
 #   curl -fsSL https://raw.githubusercontent.com/czdanika/offlinedarts-releases/main/install.sh | bash
-#   … | bash -s -- --lang=hu          (a kapcsolókat a csomag install.sh-ja kapja: --lang=en|hu|de|nl|fr|pl|cs, --no-vision)
+#   … | bash -s -- --lang=hu          (a kapcsolókat a csomag install.sh-ja kapja: --lang=en|hu|de|nl|fr|pl|cs|es, --no-vision)
 #
 # Lépések: latest.json letöltése → Ed25519-aláírás ellenőrzése (a beépített nyilvános kulccsal) → a csomag
 # letöltése → SHA-256 ellenőrzés → kicsomagolás → sudo ./install.sh. Hibánál semmit nem telepít.
@@ -40,6 +40,15 @@ W="$(mktemp -d)"; trap 'rm -rf "$W"' EXIT
 
 say "Offline Darts: checking the latest release…"
 curl -fsSL "$MANIFEST_URL" -o "$W/manifest.json" || die "Could not download the release list ($MANIFEST_URL)"
+# ha a legújabb kiadásban még nincs csomag ehhez a rendszerhez: a legutóbbi kiadás, amelyikben van (az aláírást ugyanúgy ellenőrizzük)
+has_pkg() { python3 -c 'import json,sys; sys.exit(0 if json.load(open(sys.argv[1], encoding="utf-8"))["payload"]["files"].get(sys.argv[2]) else 1)' "$1" "$target" 2>/dev/null; }
+if ! has_pkg "$W/manifest.json"; then
+  curl -fsSL "https://api.github.com/repos/czdanika/offlinedarts-releases/releases?per_page=10" -o "$W/releases.json" || die "Could not download the release list"
+  for tag in $(python3 -c 'import json,sys; print(" ".join(r["tag_name"] for r in json.load(open(sys.argv[1], encoding="utf-8")) if not r["draft"] and not r["prerelease"]))' "$W/releases.json"); do
+    curl -fsSL "https://github.com/czdanika/offlinedarts-releases/releases/download/$tag/latest.json" -o "$W/older.json" 2>/dev/null || continue
+    if has_pkg "$W/older.json"; then mv "$W/older.json" "$W/manifest.json"; break; fi
+  done
+fi
 
 # a lista szétbontása: az aláírt bájtsor (rendezett kulcsok, szóköz nélkül, UTF-8), aláírás, kid, a csomag adatai
 python3 - "$W" "$target" <<'PY' || die "Invalid release list"
